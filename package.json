@@ -52,7 +52,7 @@
     "standard-markdown": "^7.1.0",
     "standard-version": "^9.5.0",
     "tap": "^16.3.0",
-    "tar": "^6.1.11",
+    "tar": "^8.0.2",
     "typescript": "^4.8.4"
   },
   "engines": {
